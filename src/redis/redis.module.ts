@@ -8,7 +8,7 @@ import Redis from 'ioredis';
       useFactory: () => {
         return new Redis({
           host: '127.0.0.1',
-          port: 6379, // ✅ CORRECT PORT
+          port: 6379, 
         });
       },
     },
@@ -16,3 +16,4 @@ import Redis from 'ioredis';
   exports: ['REDIS_CLIENT'],
 })
 export class RedisModule {}
+
